@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fun Flash World</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff4e50, #f9d423);
+            animation: gradientShift 10s infinite alternate;
+            color: white;
+            text-align: center;
+            overflow-x: hidden;
+        }
+        @keyframes gradientShift {
+            0% { background: linear-gradient(135deg, #ff4e50, #f9d423); }
+            100% { background: linear-gradient(135deg, #24c6dc, #514a9d); }
+        }
+        h1 {
+            font-size: 3em;
+            margin-top: 20px;
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        .fun-box {
+            width: 80%;
+            max-width: 600px;
+            margin: 30px auto;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            animation: glow 2s infinite alternate;
+        }
+        @keyframes glow {
+            0% { box-shadow: 0 0 10px white; }
+            100% { box-shadow: 0 0 30px yellow; }
+        }
+        .button {
+            background: #fff;
+            color: #333;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-size: 1.2em;
+            cursor: pointer;
+            border: none;
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        footer {
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: rgba(255,255,255,0.7);
+        }
+    </style>
+</head>
+<body>
+    <h1>🎉 Welcome to Fun Flash World 🎉</h1>
+
+    <div class="fun-box">
+        <p>Enjoy colourful animations, mini-games, and surprises every time you visit! 🌈</p>
+        <button class="button" onclick="alert('You clicked the fun button! 🎯')">Click Me!</button>
+    </div>
+
+    <!-- Ad Script -->
+    <div style="margin: 20px auto;">
+        <script type="text/javascript">
+            atOptions = {
+                'key' : '52014d4c2d70669383698f1ff0686231',
+                'format' : 'iframe',
+                'height' : 300,
+                'width' : 160,
+                'params' : {}
+            };
+        </script>
+        <script type="text/javascript" src="//www.highperformanceformat.com/52014d4c2d70669383698f1ff0686231/invoke.js"></script>
+    </div>
+
+    <footer>
+        Made with ❤️ by Shourya | © 2025
+    </footer>
+</body>
+</html>
